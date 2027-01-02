@@ -1,0 +1,1 @@
+var e=`/VODTV-LOGO-1001x251.png`;export{e as t};
